@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.jdsruraltyres.co.nz/sitemap.xml
